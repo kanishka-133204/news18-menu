@@ -1,0 +1,26 @@
+.top-menu {
+    display: flex;
+    gap: 30px;
+    padding: 20px 40px;
+}
+
+.menu-item {
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.menu-item:hover {
+    color: orange;
+}
+
+/* Active menu item highlight */
+.menu-item.active {
+  color: orange;
+  border-bottom: 2px solid orange;
+  padding-bottom: 3px;
+}
+
+.menu-item {
+  cursor: pointer;
+}

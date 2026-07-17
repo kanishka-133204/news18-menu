@@ -1,0 +1,27 @@
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.logo-section h1{
+    color:#002b5c;
+    font-size:40px;
+}
+
+.header-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.header-buttons button{
+    padding:10px 15px;
+    cursor:pointer;
+}

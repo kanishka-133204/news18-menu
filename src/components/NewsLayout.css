@@ -1,0 +1,108 @@
+/* Main Layout Grid */
+.news-layout {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr;
+    gap: 30px;
+    padding: 30px 60px;
+}
+
+.top-news,
+.live-tv,
+.sidebar {
+    width: 100%;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #002b5c;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    color: #002b5c;
+}
+
+/* ── LIVE TV ── */
+.video-player {
+    background-color: #111;
+    color: white;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.play-button {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.video-player p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* TV Schedule */
+.schedule-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #555;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.schedule-item {
+    display: flex;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    align-items: center;
+}
+
+.show-time {
+    font-size: 13px;
+    color: #e63946;
+    font-weight: 700;
+    min-width: 60px;
+}
+
+.show-name {
+    font-size: 14px;
+    color: #333;
+}
+
+/* ── SIDEBAR ── */
+.sidebar-news-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    align-items: flex-start;
+}
+
+.sidebar-number {
+    font-size: 22px;
+    font-weight: 800;
+    color: #ddd;
+    min-width: 30px;
+    line-height: 1;
+}
+
+.sidebar-news-item p {
+    font-size: 14px;
+    color: #222;
+    line-height: 1.5;
+    margin: 0;
+    font-weight: 600;
+}
+
+.sidebar-news-item:hover p {
+    color: #e63946;
+    cursor: pointer;
+}
