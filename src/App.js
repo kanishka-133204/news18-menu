@@ -1,17 +1,21 @@
 import Header from './components/Header';
 import TopMenu from './components/TopMenu';
-import TrendingBar from './components/TrendingBar';
+import BreakingNewsTicker from './components/BreakingNewsTicker';
+import AdBanner from './components/AdBanner';
 import NewsLayout from './components/NewsLayout';
-import NewsGrid from './components/NewsGrid';
+import CategoryFilter from './components/CategoryFilter';
+import Footer from './components/Footer';
 
 function App() {
   return (
     <>
       <Header />
       <TopMenu />
-      <TrendingBar/>
+      <BreakingNewsTicker/>
+      <AdBanner/>
       <NewsLayout/>
-      <NewsGrid/>
+      <CategoryFilter/>
+      <Footer/>
     </>
   );
 }

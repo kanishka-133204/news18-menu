@@ -3,15 +3,23 @@ import './Header.css';
 function Header() {
     return (
         <div className="header">
+            {/* Logo Section */}
             <div className="logo-section">
-                <h1>NEWS18</h1>
-                <span>English Edition</span>
+                <div className="logo-box">
+                    <span className="logo-news">NEWS</span>
+                    <span className="logo-18">18</span>
+                </div>
+                <div className="logo-meta">
+                    <span className="edition">English Edition</span>
+                    <span className="date">Mon, Jul 20, 2026</span>
+                </div>
             </div>
 
+            {/* Header Buttons */}
             <div className="header-buttons">
-                <button>Download App</button>
-                <button>Watch Live TV</button>
-                <button>Sign In</button>
+                <button className="btn-download">📱 Download App</button>
+                <button className="btn-livetv">📺 Watch Live TV</button>
+                <button className="btn-signin">Sign In</button>
             </div>
         </div>
     );
