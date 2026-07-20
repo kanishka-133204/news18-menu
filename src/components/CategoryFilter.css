@@ -1,0 +1,94 @@
+.category-section {
+  padding: 30px 60px;
+  border-top: 2px solid #eee;
+}
+
+/* Filter Buttons Row */
+.category-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.cat-btn {
+  padding: 8px 20px;
+  border: 2px solid #002b5c;
+  background: white;
+  color: #002b5c;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.5px;
+}
+
+.cat-btn:hover {
+  background: #002b5c;
+  color: white;
+}
+
+/* Active button */
+.cat-btn.active {
+  background: #e63946;
+  color: white;
+  border-color: #e63946;
+}
+
+/* News Grid */
+.filtered-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.filtered-card {
+  cursor: pointer;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.filtered-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.filtered-card-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.filtered-card-content {
+  padding: 12px;
+  background: white;
+}
+
+.filtered-category {
+  font-size: 11px;
+  font-weight: 700;
+  color: #e63946;
+  letter-spacing: 1px;
+}
+
+.filtered-title {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 6px;
+  color: #222;
+}
+
+.filtered-card:hover .filtered-title {
+  color: #e63946;
+}
+
+.no-news {
+  font-size: 16px;
+  color: #999;
+  text-align: center;
+  padding: 40px 0;
+}

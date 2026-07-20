@@ -1,0 +1,76 @@
+.ticker-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  background: white;
+  gap: 15px;
+  overflow: hidden;
+}
+
+.ticker-label {
+  font-size: 13px;
+  font-weight: 800;
+  color: #333;
+  white-space: nowrap;
+  min-width: fit-content;
+}
+
+/* Scrolling area */
+.ticker-scroll {
+  flex: 1;
+  overflow: hidden;
+}
+
+.ticker-items {
+  display: inline-flex;
+  animation: scroll-left 20s linear infinite;
+  white-space: nowrap;
+}
+
+.ticker-item {
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+.ticker-item:hover {
+  color: #e63946;
+}
+
+/* Scroll animation */
+@keyframes scroll-left {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.social-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  color: white;
+  border: none;  
+  cursor: pointer; 
+}
+
+.whatsapp  { background: #25D366; }
+.facebook  { background: #1877F2; }
+.twitter   { background: #000000; }
+.youtube   { background: #FF0000; }
+.google    { background: #4285F4; }
+.instagram { background: #E1306C; }
