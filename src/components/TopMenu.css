@@ -1,26 +1,31 @@
+/* Menu wrapper */
 .top-menu {
     display: flex;
-    gap: 30px;
-    padding: 20px 40px;
+    gap: 5px;
+    padding: 0 40px;
+    background: #002b5c;  /* ← dark blue background */
+    overflow-x: auto;
 }
 
+/* Each menu item */
 .menu-item {
-    font-size: 18px;
+    font-size: 14px;
     font-weight: 600;
     cursor: pointer;
+    color: #ffffff;       /* ← white text */
+    padding: 14px 16px;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s ease;
 }
 
 .menu-item:hover {
-    color: orange;
+    color: #FFD700;       /* ← gold on hover */
+    background: rgba(255,255,255,0.1);
 }
 
-/* Active menu item highlight */
+/* Active item — gold underline */
 .menu-item.active {
-  color: orange;
-  border-bottom: 2px solid orange;
-  padding-bottom: 3px;
-}
-
-.menu-item {
-  cursor: pointer;
+    color: #FFD700;
+    border-bottom: 3px solid #FFD700;
 }

@@ -62,3 +62,14 @@ export const newsCards = [
     image: "https://placehold.co/400x200/2c3e50/ffffff?text=INDIA+NEWS",
   },
 ];
+
+// Trending Topics
+export const trendingTopics = [
+  "Jantar Mantar Protest",
+  "Fifa World Cup Winners",
+  "Parliament Monsoon Session",
+  "Iran US War",
+  "CJP Parliament March",
+  "Delhi Rain Alert",
+  "PM Modi Australia Visit",
+];
